@@ -1,0 +1,6 @@
+{"name":"motion-project","version":"1.0.0","private":true,
+ "scripts":{"dev":"remotion studio","render":"remotion render Main out/galata.mp4 --gl=angle",
+  "render:draft":"remotion render Main out/galata-draft.mp4 --gl=angle --scale=0.5",
+  "render:soft":"remotion render Main out/galata.mp4 --gl=swangle --concurrency=1"},
+ "dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","remotion":"4.0.x","@remotion/cli":"4.0.x","three":"0.128.0"},
+ "devDependencies":{"typescript":"^5.4.0","@types/react":"^18.3.0"}}

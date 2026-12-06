@@ -1,0 +1,250 @@
+{
+ "title": "Contoh: Galata 30 detik (SAMPLE, ganti sesuai cerita lu)",
+ "fps": 30,
+ "duration": 900,
+ "shots": [
+  0,
+  150,
+  300,
+  450,
+  600,
+  750,
+  900
+ ],
+ "trans": [
+  {
+   "f": 150,
+   "type": "black",
+   "w": 12,
+   "a": [
+    [
+     "whoosh",
+     -21,
+     0.8
+    ],
+    [
+     "boom",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "f": 300,
+   "type": "white",
+   "w": 10,
+   "a": [
+    [
+     "riser",
+     -45,
+     0.7
+    ],
+    [
+     "boom",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "f": 450,
+   "type": "wipe",
+   "w": 14,
+   "a": [
+    [
+     "whoosh",
+     -21,
+     0.9
+    ]
+   ]
+  },
+  {
+   "f": 600,
+   "type": "iris",
+   "w": 16,
+   "a": [
+    [
+     "whoosh",
+     -21,
+     0.8
+    ],
+    [
+     "boom",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "f": 750,
+   "type": "dusk",
+   "w": 14,
+   "a": [
+    [
+     "riser",
+     -45,
+     0.6
+    ],
+    [
+     "boom",
+     0,
+     0.8
+    ]
+   ]
+  },
+  {
+   "f": 900,
+   "type": "black",
+   "w": 22,
+   "a": [
+    [
+     "chime",
+     -40,
+     0.7
+    ]
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "f": 0,
+   "t": "amb",
+   "v": 0.55
+  },
+  {
+   "f": 0,
+   "t": "whoosh",
+   "v": 0.8
+  },
+  {
+   "f": 21,
+   "t": "boom",
+   "v": 0.95
+  },
+  {
+   "f": 55,
+   "t": "gull",
+   "v": 0.5
+  },
+  {
+   "f": 200,
+   "t": "gull",
+   "v": 0.4
+  },
+  {
+   "f": 330,
+   "t": "gull",
+   "v": 0.45
+  },
+  {
+   "f": 504,
+   "t": "whoosh",
+   "v": 0.7
+  },
+  {
+   "f": 655,
+   "t": "horn",
+   "v": 0.55
+  },
+  {
+   "f": 700,
+   "t": "chime",
+   "v": 0.55
+  }
+ ],
+ "hero": [
+  {
+   "id": "hook",
+   "f0": 21,
+   "f1": 84,
+   "x": 0.7,
+   "h": 0.95,
+   "enter": "pop"
+  },
+  {
+   "id": "orbit",
+   "f0": 168,
+   "f1": 250,
+   "x": 0.14,
+   "h": 0.55,
+   "enter": "rise"
+  },
+  {
+   "id": "crane",
+   "f0": 345,
+   "f1": 430,
+   "x": 0.85,
+   "h": 0.6,
+   "enter": "rise"
+  },
+  {
+   "id": "fly",
+   "f0": 493,
+   "f1": 557,
+   "x": 0.5,
+   "h": 0.9,
+   "enter": "fly"
+  },
+  {
+   "id": "outro",
+   "f0": 770,
+   "f1": 899,
+   "x": 0.72,
+   "h": 0.9,
+   "enter": "pop"
+  }
+ ],
+ "vo": [
+  {
+   "f": 24,
+   "text": "Siap? Tiga puluh detik keliling Galata.",
+   "v": 1.0,
+   "file": "vo/01.wav"
+  },
+  {
+   "f": 170,
+   "text": "Kita mulai dari air, lalu naik ke menara.",
+   "v": 1.0,
+   "file": "vo/02.wav"
+  }
+ ],
+ "duck": 0.5,
+ "beats": [
+  {
+   "name": "HOOK",
+   "f0": 0,
+   "f1": 84,
+   "note": "pop-in karakter + teks slam di boom frame 21"
+  },
+  {
+   "name": "ORBIT",
+   "f0": 150,
+   "f1": 300,
+   "note": "orbit menara, lower third lokasi"
+  },
+  {
+   "name": "CRANE",
+   "f0": 300,
+   "f1": 450,
+   "note": "naik ke puncak, karakter rise"
+  },
+  {
+   "name": "FLY-BY",
+   "f0": 450,
+   "f1": 600,
+   "note": "terbang atap kota, cameo melintas sinkron whoosh"
+  },
+  {
+   "name": "SENJA",
+   "f0": 600,
+   "f1": 750,
+   "note": "rendah di atas air, klakson kapal"
+  },
+  {
+   "name": "OUTRO",
+   "f0": 750,
+   "f1": 900,
+   "note": "pull-back malam, CTA"
+  }
+ ]
+}
